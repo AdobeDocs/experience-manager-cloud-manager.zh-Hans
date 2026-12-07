@@ -16,11 +16,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: 628eceafe63153d64151937df85937135bdc8e7b
 workflow-type: tm+mt
-source-wordcount: 421
+source-wordcount: '421'
 ht-degree: 60%
-
 ---
-
 # 重要概念 {#key-concepts}
 
 Cloud Manager包含许多概念和术语。 本文总结了开始使用Cloud Manager时的一些最重要的概念。
@@ -41,7 +39,7 @@ Cloud Manager包含许多概念和术语。 本文总结了开始使用Cloud Man
 
 ## 环境 {#environment}
 
-环境是一个[程序](#program)内的单个虚拟机集群 对于 AEM，这种环境由一个创作实例（（可选）带有一个额外的冷辅助创作实例）、零个或多个发布实例、一个或多个 Dispatcher 实例和一个负载平衡器组成。
+环境是一个[程序](#program)内的单个虚拟机集群 对于 AEM，这种环境由一个创作实例（可选配一个额外的冷备用创作实例）、零个或多个发布实例、一个或多个 Dispatcher 实例和一个负载平衡器组成。
 
 ## Git 存储库 {#git-repository}
 
@@ -53,7 +51,7 @@ Git 存储库是一个存储客户特定源代码的位置，可[使用 Git](htt
 
 ## 组织 {#organization}
 
-组织是代表企业客户的 Adobe 构造。 一家公司可以有多个组织，具体取决于它们在Adobe Identity Management System (IMS)中的配置方式。
+组织是 Adobe 中代表企业客户的一个概念。 一家公司可以有多个组织，具体取决于它们在Adobe Identity Management System (IMS)中的配置方式。
 
 ## 管道 {#pipeline}
 
