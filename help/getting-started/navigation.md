@@ -14,16 +14,14 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: dac18093bc590afbd33e358582b3f1c703ce23e1
+source-git-commit: 4c1dca61c567664d247782accf2a73b548eff8d4
 workflow-type: tm+mt
-source-wordcount: 1640
-ht-degree: 36%
-
+source-wordcount: '1551'
+ht-degree: 37%
 ---
-
 # 导航Cloud Manager UI {#navigation}
 
-了解 Cloud Manager UI 的组织方式，以及如何管理您的程序和环境。
+了解 Cloud Manager UI 的组织方式，以及如何通过导航来管理您的程序和环境。
 
 Cloud Manager UI 主要由两个图形界面组成：
 
@@ -59,14 +57,13 @@ Cloud Manager UI 主要由两个图形界面组成：
 
 | 区域 | 描述 |
 | --- | --- |
-| ![显示菜单图标，汉堡](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ShowMenu_18_N.svg) | 一个下拉菜单，提供对各个项目特定部分的选项卡的访问。<br>要确定您的程序具有的服务类型（AMS或AEMaaCS），请参阅本文档的[程序卡部分](#program-cards)。 |
+| 显示菜单图标，汉堡 | 一个下拉菜单，提供对各个项目特定部分的选项卡的访问。<br>要确定您的程序具有的服务类型（AMS或AEMaaCS），请参阅本文档的[程序卡部分](#program-cards)。 |
 | ![Adobe红白图标](/help/getting-started/assets/AdobeLogoWhiteOnRed.svg) Cloud Manager | 单击以打开Cloud Manager的&#x200B;**我的程序**&#x200B;控制台，无论您在Cloud Manager中的哪个位置。 |
 | *`Name of selected organization`* | 组织选择器显示您当前登录的组织（在此示例中为&#x200B;*Foundation Internal*）。 如果您的Adobe ID与多个组织相关联，请单击以切换到另一个组织。 |
 | ![反馈图标](/help/getting-started/assets/AppComment.svg)反馈 | 单击以向Adobe提供有关Cloud Manager的反馈。 |
-| ![AI助手图标](/help/getting-started/assets/AIChat.svg) | AI Assistant提供了一个对话界面，旨在简化对AEM相关查询的查找。 查看[AI助手](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-65/content/ai-in-aem/ai-assistant/ai-assistant-in-aem#) |
-| ![“帮助”图标](https://spectrum.adobe.com/static/icons/workflow_18/Smock_HelpOutline_18_N.svg) | 单击以提供对学习和支持资源的快速访问。 |
+| “帮助”图标 | 单击以提供对学习和支持资源的快速访问。 |
 | ![白铃图标](/help/getting-started/assets/Bell.svg) | 单击以查看当前分配的未完成[通知的数量](/help/using/notifications.md) |
-| ![应用图标](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) | 单击可在AEM主页和AEM解决方案之间快速移动 |
+| “应用程序”图标 | 单击可在AEM主页和AEM解决方案之间快速移动 |
 | *`Dynamic Account icon`* | 单击您的用户图片以访问您的&#x200B;**帐户设置**&#x200B;和&#x200B;**程序设置**，或者注销。<br>如果您选择不添加用户图片，则会随机分配图标（如上面的工具栏图像所示）。 |
 
 <!--
@@ -118,8 +115,8 @@ call-to-action和统计信息部分为您的组织提供聚合数据。 例如�
   * 创建日期
   * 项目名称
   * 状态
-* ![向下排序图标](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderDown_18_N.svg) / ![向上排序图标](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderUp_18_N.svg)分别向上或向下排序程序。
-* ![经典网格视图图标](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ClassicGridView_18_N.svg) / ![文本项目符号图标或列表](https://spectrum.adobe.com/static/icons/workflow_18/Smock_TextBulleted_18_N.svg)分别以网格表单或列表表单查看程序。
+* 向下排序/向上排序图标 — 分别向上或向下排序程序。
+* 传统网格视图图标/文本项目符号图标或列表 — 分别以网格表单或列表表单查看程序。
 
 #### 程序信息卡 {#program-cards}
 
@@ -136,11 +133,11 @@ call-to-action和统计信息部分为您的组织提供聚合数据。 例如�
 * 已配置的解决方案
 * 创建日期
 
-单击![信息图标](/help/getting-started/assets/Info.svg)可快速访问有关程序的其他信息（在列表视图中很有用）。
+单击信息图标可快速访问有关项目群的其他信息（在列表视图中很有用）。
 
 Cloud Manager AMS中的![信息弹出窗口](/help/getting-started/assets/cloud-manager-information-view.png)
 
-单击![更多图标，省略号](https://spectrum.adobe.com/static/icons/workflow_18/Smock_More_18_N.svg)可访问您可对项目执行的其他操作。
+单击更多图标，通过省略号可访问您可对项目执行的其他操作。
 
 ![程序的省略号按钮](/help/getting-started/assets/cloud-manager-program-ellipsis.png)
 

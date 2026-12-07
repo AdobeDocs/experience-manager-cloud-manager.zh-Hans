@@ -1,6 +1,6 @@
 ---
-title: Cloud Manager 2026.11.0发行说明
-description: 了解Adobe Managed Services中的Cloud Manager 2026.11.0版本。
+title: Cloud Manager 2026.12.0发行说明
+description: 了解Adobe Managed Services中的Cloud Manager 2026.12.0版本。
 feature: Release Information
 exl-id: cc1dc94b-129d-4de7-8e57-8fc5dcba7d9f
 TQID: 'https://experienceleague.adobe.com/4zfTpSYuFwrJZ-oeL1SObT14v2Rd--Z1hKn5JllHAro'
@@ -21,40 +21,35 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: b48085c8209c0802f6f2d321865bd1a1ee786139
+source-git-commit: f8852a4adcf4193b69455834e9bcc8ffb518993a
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 8%
+source-wordcount: '299'
+ht-degree: 11%
 ---
 
-# Adobe Managed Services中的Cloud Manager 2026.11.0发行说明 {#release-notes}
+# Adobe Managed Services中的Cloud Manager 2026.12.0发行说明 {#release-notes}
 
 <!-- add "hold: true" to metadata above to be able to commit/merge to Main WITHOUT Publishig -->
 
 <!-- RELEASE WIKI  https://wiki.corp.adobe.com/display/DMSArchitecture/Cloud+Manager+2025.04.0+Release -->
 
-了解Adobe Managed Services中的[!UICONTROL Cloud Manager] 2026.11.0版本。
+了解Adobe Managed Services中的[!UICONTROL Cloud Manager] 2026.12.0版本。
 
 另请参阅 [Adobe Experience Manager as a Cloud Service 的当前发行说明](https://experienceleague.adobe.com/zh-hans/docs/experience-manager-cloud-service/content/release-notes/home)。
 
 ## 发行日期 {#release-date}
 
-[!UICONTROL Cloud Manager] 2026.11.0的发布日期是2026年11月5日星期四。
+[!UICONTROL Cloud Manager] 2026.12.0的发布日期是2026年12月3日星期四。
 <!-- There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
-下一个计划发布于2026年12月3日星期四。
+下一个计划发布于2027年1月21日星期四。
 
 <!-- SAVE FOR FUTURE POSSIBLE USE There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
 ## 新增功能 {#new-features}
 
-### AEM Managed Services的Web层管道 {#web-tier-pipelines}
+本月的Cloud Manager版本中没有新增功能。
 
-Cloud Manager现在支持AMS程序的专用Web层管道，允许团队独立于全栈部署部署Dispatcher和Web层配置。 这样可以在Web层更改上加快迭代，同时减少不必要的完整管道执行。
-
-配置Web层管道后，全栈管道会自动跳过该环境的Web层部署，以防止部署冲突。 删除Web层管道会自动恢复默认部署行为。<!-- CMGR-27553 -->
-
-查看[Web层配置管道](/help/overview/ci-cd-pipelines.md#web-tier-config-pipelines)。
 
 ## Beta 计划 {#beta-program}
 
@@ -72,14 +67,14 @@ The following beta program opportunity is currently available:
 
 ## 错误修复 {#bug-fixes}
 
-
-* 代码质量扫描在大型项目上失败。 代码质量(SonarQube)扫描会生成多GB的调试日志，并在扫描某些捆绑的库时终止，从而导致生成失败。 已更正扫描，以便在受影响的项目中正常完成扫描。 (CMGR-80025)
-
-* 网站使用CSV导出显示月份标签移动了一个月。 在许可证>站点使用详细信息页面上，CSV导出显示位于后UTC时区的用户一个月前移动的标签数。 现在，无论用户的时区如何，导出都会显示正确的月份标签。 (CMGR-80903)
-
-* 重用访问令牌名称不再覆盖现有令牌。 在程序中重用现有的访问令牌名称会覆盖共享令牌并创建重复的访问密钥。 Cloud Manager现在可以正确处理令牌名称重用，防止意外覆盖和重复。 (CMGR-81236)
+* 停止计划生产部署返回错误。 在计划步骤取消生产部署失败，出现HTTP 500错误，因为取消命令在内部被错误解释。 现在，停止计划生产部署可正常进行。 (CMGR-82228)
+* 管道执行详细信息在结果第一页之外打开。 为不在当前页面上的管道打开执行详细信息时，重定向不正确，无法加载。 现在将加载选定的管道，并且执行详细信息会可靠地打开，无论项目有多少管道。 (CMGR-82574)
+* Git通过Git代理推送大于1 MB的数据失败。 包大约超过1 MB的Git推送失败，因为HTTP标头在上游转发不正确。 现在，通过Cloud Manager Git代理成功完成了大型推送。 (CMGR-82704)
+* 创建或重命名令牌时未显示访问令牌名称错误。 创建或重命名存储库访问令牌时，UI中未显示诸如已使用名称或保留名称等错误，导致用户没有反馈。 这些验证消息现在可正确显示。 (CMGR-81582)
 
 
-<!--
-Known Issues {#known-issues}
--->
+<!-- There are no significant bug fixes in the December 2027 Cloud Manager release. -->
+
+<!-- ## Known issues {#known-issues} -->
+
+
